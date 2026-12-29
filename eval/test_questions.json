@@ -1,0 +1,221 @@
+[
+  {
+    "id": 1,
+    "category": "single_document",
+    "question": "How long does sunlight take to travel from the Sun to Earth?",
+    "expected_source": "SolarSystemOverview.pdf",
+    "expected_sources": [
+      "SolarSystemOverview.pdf"
+    ],
+    "expected_page": 1,
+    "expected_keyword": "8 minutes and 20 seconds",
+    "expected_keywords": [
+      "8 minutes and 20 seconds"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 2,
+    "category": "single_document",
+    "question": "Which planet has the hottest surface temperature?",
+    "expected_source": "SolarSystemOverview.pdf",
+    "expected_sources": [
+      "SolarSystemOverview.pdf"
+    ],
+    "expected_page": 1,
+    "expected_keyword": "Venus",
+    "expected_keywords": [
+      "Venus"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 3,
+    "category": "single_document",
+    "question": "What is the largest volcano in the Solar System?",
+    "expected_source": "SolarSystemOverview.pdf",
+    "expected_sources": [
+      "SolarSystemOverview.pdf"
+    ],
+    "expected_page": 1,
+    "expected_keyword": "Olympus Mons",
+    "expected_keywords": [
+      "Olympus Mons"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 4,
+    "category": "single_document",
+    "question": "Which gas makes up roughly 78% of Earth's dry air?",
+    "expected_source": "EarthAtmosphereOverview.pdf",
+    "expected_sources": [
+      "EarthAtmosphereOverview.pdf"
+    ],
+    "expected_page": 1,
+    "expected_keyword": "Nitrogen",
+    "expected_keywords": [
+      "Nitrogen"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 5,
+    "category": "single_document",
+    "question": "Where is the ozone layer located?",
+    "expected_source": "EarthAtmosphereOverview.pdf",
+    "expected_sources": [
+      "EarthAtmosphereOverview.pdf"
+    ],
+    "expected_page": 1,
+    "expected_keyword": "stratosphere",
+    "expected_keywords": [
+      "stratosphere"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 6,
+    "category": "single_document",
+    "question": "Which clouds are thin, wispy, and composed of ice crystals?",
+    "expected_source": "EarthAtmosphereOverview.pdf",
+    "expected_sources": [
+      "EarthAtmosphereOverview.pdf"
+    ],
+    "expected_page": 1,
+    "expected_keyword": "Cirrus",
+    "expected_keywords": [
+      "Cirrus"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 7,
+    "category": "single_document",
+    "question": "What are the tiny leaf pores called that release water vapor during transpiration?",
+    "expected_source": "WaterCycleOverview.pdf",
+    "expected_sources": [
+      "WaterCycleOverview.pdf"
+    ],
+    "expected_page": null,
+    "expected_keyword": "stomata",
+    "expected_keywords": [
+      "stomata"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 8,
+    "category": "single_document",
+    "question": "Roughly what percentage of Earth's total water is stored in oceans and seas?",
+    "expected_source": "WaterCycleOverview.pdf",
+    "expected_sources": [
+      "WaterCycleOverview.pdf"
+    ],
+    "expected_page": null,
+    "expected_keyword": "97.2%",
+    "expected_keywords": [
+      "97.2%"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 9,
+    "category": "single_document",
+    "question": "What is the upper boundary of the saturated zone underground called?",
+    "expected_source": "WaterCycleOverview.pdf",
+    "expected_sources": [
+      "WaterCycleOverview.pdf"
+    ],
+    "expected_page": null,
+    "expected_keyword": "water table",
+    "expected_keywords": [
+      "water table"
+    ],
+    "expected_behavior": "grounded_answer_with_citation"
+  },
+  {
+    "id": 10,
+    "category": "cross_document",
+    "question": "Compare the atmosphere of Venus with Earth's dry air composition.",
+    "expected_source": null,
+    "expected_sources": [
+      "SolarSystemOverview.pdf",
+      "EarthAtmosphereOverview.pdf"
+    ],
+    "expected_page": null,
+    "expected_keyword": null,
+    "expected_keywords": [
+      "Venus",
+      "Nitrogen"
+    ],
+    "expected_behavior": "multi_document_synthesis"
+  },
+  {
+    "id": 11,
+    "category": "cross_document",
+    "question": "In which atmospheric layer does almost all weather occur, and how much more water vapor can the atmosphere hold for every 1 degree Celsius of warming?",
+    "expected_source": null,
+    "expected_sources": [
+      "EarthAtmosphereOverview.pdf",
+      "WaterCycleOverview.pdf"
+    ],
+    "expected_page": null,
+    "expected_keyword": null,
+    "expected_keywords": [
+      "Troposphere",
+      "7%"
+    ],
+    "expected_behavior": "multi_document_synthesis"
+  },
+  {
+    "id": 12,
+    "category": "cross_document",
+    "question": "How long does sunlight take to travel from the Sun to Earth, and roughly what percentage of Earth's total water is stored in oceans and seas?",
+    "expected_source": null,
+    "expected_sources": [
+      "SolarSystemOverview.pdf",
+      "WaterCycleOverview.pdf"
+    ],
+    "expected_page": null,
+    "expected_keyword": null,
+    "expected_keywords": [
+      "8 minutes and 20 seconds",
+      "97.2%"
+    ],
+    "expected_behavior": "multi_document_synthesis"
+  },
+  {
+    "id": 13,
+    "category": "out_of_context",
+    "question": "What is the recipe for tiramisu?",
+    "expected_source": null,
+    "expected_sources": [],
+    "expected_page": null,
+    "expected_keyword": null,
+    "expected_keywords": [],
+    "expected_behavior": "refuse_out_of_context"
+  },
+  {
+    "id": 14,
+    "category": "out_of_context",
+    "question": "What is the capital of France?",
+    "expected_source": null,
+    "expected_sources": [],
+    "expected_page": null,
+    "expected_keyword": null,
+    "expected_keywords": [],
+    "expected_behavior": "refuse_out_of_context"
+  },
+  {
+    "id": 15,
+    "category": "out_of_context",
+    "question": "Who wrote the novel Pride and Prejudice?",
+    "expected_source": null,
+    "expected_sources": [],
+    "expected_page": null,
+    "expected_keyword": null,
+    "expected_keywords": [],
+    "expected_behavior": "refuse_out_of_context"
+  }
+]
