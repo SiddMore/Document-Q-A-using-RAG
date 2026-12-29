@@ -24,64 +24,68 @@ A containerized Retrieval-Augmented Generation (RAG) application that parses PDF
 
 ## Project Structure
 
-**doc-qa-rag/**
-**├── app/**
+```text
+doc-qa-rag/
+├── app/
 │   ├── __init__.py
 │   ├── config.py             # Environment settings loader
 │   ├── rag.py                # PDF chunking, ChromaDB indexing, retrieval, grounded QA
 │   ├── schemas.py            # Pydantic request/response models
 │   └── main.py               # FastAPI endpoints
-**├── ui/**
+├── ui/
 │   └── streamlit_app.py      # Chat UI, PDF upload, document filter, source inspector
-**├── eval/**
+├── eval/
 │   ├── test_questions.json   # 15-question eval set (single-doc, cross-doc, out-of-context)
 │   └── evaluate.py           # Hit Rate@k, MRR@k, keyword recall, refusal check
-**├── sample_docs/**              # Non-confidential sample PDFs for reproducing benchmarks
+├── sample_docs/              # Non-confidential sample PDFs for reproducing benchmarks
 │   ├── EarthAtmosphereOverview.pdf
 │   ├── SolarSystemOverview.pdf
 │   └── WaterCycleOverview.pdf
-├── **Dockerfile**
-├── **docker-compose.yml**
-├── **requirements.txt**
-└── **.env.example**
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── .env.example
+```
 
+## Quick Start (Docker Compose)
 
-**## Quick Start (Docker Compose)**
+1. **Clone the repository and create `.env`:**
 
-**1. Clone the repository and create '.env':**
-        powershell
-   # PowerShell (Windows)
+   **PowerShell (Windows)**
+   ```powershell
    Copy-Item .env.example .env
-   
-        bash
-   # Bash (macOS / Linux / WSL)
-   cp .env.example .env
-   
-   Add your Google AI Studio key to 'GOOGLE_API_KEY' in '.env'.
+   ```
 
-**2. Build and launch both services:**
-        bash
+   **Bash (macOS / Linux / WSL)**
+   ```bash
+   cp .env.example .env
+   ```
+
+   Add your Google AI Studio key to `GOOGLE_API_KEY` in `.env`.
+
+2. **Build and launch both services:**
+   ```bash
    docker compose up --build
-  
+   ```
    - FastAPI Swagger docs: `http://localhost:8000/docs`
    - Streamlit chat UI: `http://localhost:8501`
 
-**3. Upload the sample PDFs and run the evaluation (optional):**
+3. **Upload the sample PDFs and run the evaluation (optional):**
    Upload all three PDFs from `sample_docs/` via the Streamlit sidebar at `http://localhost:8501` (or `POST /ingest`), then run:
-        bash
+   ```bash
    docker compose exec api python -m eval.evaluate --k 4
-   
+   ```
 
 ## Local Development (Without Docker)
 
-    powershell
+```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 uvicorn app.main:app --reload       # Terminal 1
 streamlit run ui/streamlit_app.py   # Terminal 2
 python -m eval.evaluate --k 4       # Terminal 3
-
+```
 
 ## API Endpoints
 
