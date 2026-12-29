@@ -3,15 +3,16 @@
 A containerized Retrieval-Augmented Generation (RAG) application that parses PDF documents, stores embeddings in ChromaDB, retrieves top matching chunks using cosine distance, and grounds Gemini API answers with inline `[source, p. page]` citations.
 
 ## Architecture
-
-**PDF Upload (Streamlit UI)**
+```text
+PDF Upload (Streamlit UI)
         │
         ▼
-**FastAPI Backend (/ingest, /documents, /ask, /health)**
+FastAPI Backend (/ingest, /documents, /ask, /health)
         │
         ├── Ingestion: pypdf → RecursiveCharacterTextSplitter → gemini-embedding-2 (768-dim) → ChromaDB (cosine)
         │
         └── Query:     Embed question → Top-k ChromaDB retrieval → gemini-3.5-flash-lite → Cited answer + sources
+```
 
 
 ## Tech Stack
